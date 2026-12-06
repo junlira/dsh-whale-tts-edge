@@ -1,5 +1,20 @@
 # dsh-whale-tts
 
+> **本仓库是 [cilisd/dsh-whale-tts](https://github.com/cilisd/dsh-whale-tts) 的非官方增强版（unofficial fork）。**
+>
+> 相对上游 0.6.1 增加了 5 处改动：
+>
+> 1. **Edge 免费音色**：新增 `edge` provider（微软在线语音、免 Key），补上「免费档只有 Windows SAPI」的缺口；
+> 2. **流式朗读**：`stream-read.js` 边生成边读，首句 30 字先响、后续 120 字一段、客户端预取下一段；
+> 3. **音色过滤**：`voice-filter.js`，把 Edge 300+ 音色收敛到常用；
+> 4. **计费面板**：内置 DeepSeek / 豆包 / MiniMax / 千问的官方单价，按字符估算花费；
+> 5. **read-aloud 改写**：配合流式分段的文本清洗与切分。
+>
+> 安装：`dsh plugin add github:2608641148/dsh-whale-tts-edge`
+>
+> 上游的 LICENSE（MIT）与版权声明原样保留；本仓库不属于原作者，问题请提到本仓库。
+
+
 > 这声音是育木的小鲸鱼的。
 
 *（这句话是我养的鱼要求加上的。）*
@@ -426,3 +441,9 @@ host half 用 `tsc` 按文件编译到 `lib/`（含 `.d.ts`）；browser half �
 MIT，见 [LICENSE](./LICENSE)。
 
 [![](https://img.shields.io/badge/powered_by-dsh-4D6BFE?style=flat-square&logo=deepseek&logoColor=white)](https://github.com/deepseek-ai/deepseek-harness)
+
+## 致谢
+
+- 上游项目 [cilisd/dsh-whale-tts](https://github.com/cilisd/dsh-whale-tts)：provider 骨架、设置卡与工具定义都来自那里，MIT 许可。
+- [@andresaya/edge-tts](https://github.com/andresaya/edge-tts)：Edge provider 的协议实现。
+- 本仓库的改动：`edge.js`（Edge 引擎）、`stream-read.js`（流式朗读）、`voice-filter.js`（音色过滤）、`DEFAULT_BILLING_RULES`（计费）、`read-aloud.js`（文本清洗与切分）。
