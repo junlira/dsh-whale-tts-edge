@@ -10,7 +10,7 @@
 > 4. **计费面板**：内置 DeepSeek / 豆包 / MiniMax / 千问的官方单价，按字符估算花费；
 > 5. **read-aloud 改写**：配合流式分段的文本清洗与切分。
 >
-> 安装：`dsh plugin add github:2608641148/dsh-whale-tts-edge`
+> 安装：`dsh plugin add github:junlira/dsh-whale-tts-edge`
 >
 > 上游的 LICENSE（MIT）与版权声明原样保留；本仓库不属于原作者，问题请提到本仓库。
 
